@@ -1,0 +1,13 @@
+{
+  "nombre": "copiar_archivo",
+  "version": "1.1",
+  "descripcion": "Copia un archivo de un lugar a otro",
+  "tipo": "comando_interno",
+  "alias": ["copiar", "cp", "copy"],
+  "parametros": {
+    "origen": {"tipo": "string", "requerido": true},
+    "destino": {"tipo": "string", "requerido": true}
+  },
+  "perfil_minimo": "standard",
+  "timeout_segundos": 120
+}

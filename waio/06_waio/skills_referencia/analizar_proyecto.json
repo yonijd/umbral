@@ -1,0 +1,15 @@
+{
+  "nombre": "analizar_proyecto",
+  "version": "1.1",
+  "descripcion": "Analiza la estructura de una carpeta y genera un resumen",
+  "tipo": "script",
+  "script": "analizar_proyecto.py",
+  "ruta_script": "core/analizar_proyecto/analizar_proyecto.py",
+  "alias": ["analizar", "analyze"],
+  "parametros": {
+    "ruta": {"tipo": "string", "requerido": false, "defecto": "."},
+    "profundidad": {"tipo": "number", "requerido": false, "defecto": 3}
+  },
+  "perfil_minimo": "standard",
+  "timeout_segundos": 180
+}

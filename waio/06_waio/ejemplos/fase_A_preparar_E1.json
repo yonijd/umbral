@@ -1,0 +1,14 @@
+{
+  "_descripcion": "Ejemplo de JSON de Fase A para preparar E1. Sustituir [RUTA_PROYECTO] y [ARCHIVO_N] por rutas reales. Ejecutar cuando el proyecto auditado tenga logs/codigo accesibles.",
+  "transaccion_id": "tx_waioumbral_preparar_E1_YYYYMMDD_HHMMSS",
+  "acciones": [
+    {"comando": "estado"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio", "profundidad": 2},
+    {"comando": "listia", "ruta": "[RUTA_PROYECTO]", "profundidad": 2},
+    {"comando": "grep", "ruta": "[RUTA_PROYECTO]", "patron": "error|exception|fail|undefined|null|timeout", "regex": true, "extension": ".js", "excluir": "node_modules", "contexto": 1},
+    {"comando": "grep", "ruta": "[RUTA_PROYECTO]", "patron": "error|exception|fail|undefined|null|timeout", "regex": true, "extension": ".log", "contexto": 1},
+    {"comando": "copiar_archivo", "origen": "[RUTA_PROYECTO]/[ARCHIVO_1]", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E1_codigo_logs/[ARCHIVO_1]"},
+    {"comando": "copiar_archivo", "origen": "[RUTA_PROYECTO]/[ARCHIVO_2]", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E1_codigo_logs/[ARCHIVO_2]"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E1_codigo_logs", "profundidad": 1}
+  ]
+}

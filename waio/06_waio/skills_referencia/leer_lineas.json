@@ -1,0 +1,14 @@
+{
+  "nombre": "leer_lineas",
+  "version": "1.1",
+  "descripcion": "Lee un rango especifico de lineas de un archivo",
+  "tipo": "comando_interno",
+  "alias": ["head", "read_lines"],
+  "parametros": {
+    "ruta": {"tipo": "string", "requerido": true},
+    "inicio": {"tipo": "number", "requerido": false, "defecto": 1},
+    "fin": {"tipo": "number", "requerido": true}
+  },
+  "perfil_minimo": "readonly",
+  "timeout_segundos": 120
+}

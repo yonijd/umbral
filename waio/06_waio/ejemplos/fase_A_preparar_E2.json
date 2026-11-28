@@ -1,0 +1,13 @@
+{
+  "_descripcion": "Ejemplo de JSON de Fase A para preparar E2. Como no hay skill de captura de pantalla, las capturas se hacen a mano y se guardan en 00_proyecto/capturas/. Este JSON solo las mueve a 02_material/E2_pantallas/ con la convencion de nombres.",
+  "transaccion_id": "tx_waioumbral_preparar_E2_YYYYMMDD_HHMMSS",
+  "acciones": [
+    {"comando": "estado"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/capturas", "profundidad": 1},
+    {"comando": "copiar_archivo", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/capturas/01_inicio.png", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E2_pantallas/01_inicio.png"},
+    {"comando": "copiar_archivo", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/capturas/02_operacion_principal.png", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E2_pantallas/02_operacion_principal.png"},
+    {"comando": "copiar_archivo", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/capturas/03_estado_vacio.png", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E2_pantallas/03_estado_vacio.png"},
+    {"comando": "copiar_archivo", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/capturas/04_error.png", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E2_pantallas/04_error.png"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E2_pantallas", "profundidad": 1}
+  ]
+}

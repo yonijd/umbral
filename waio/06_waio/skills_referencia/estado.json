@@ -1,0 +1,12 @@
+{
+  "nombre": "estado",
+  "version": "1.1",
+  "descripcion": "Muestra el estado actual de WAIO: workdir, perfil, version, skills, procesos, locks, triggers, ultimo JSON procesado.",
+  "tipo": "script",
+  "script": "estado.py",
+  "ruta_script": "core/estado/estado.py",
+  "alias": ["status", "state"],
+  "parametros": {},
+  "perfil_minimo": "standard",
+  "timeout_segundos": 60
+}

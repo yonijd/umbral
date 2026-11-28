@@ -1,0 +1,10 @@
+{
+  "_descripcion": "Ejemplo de JSON de Fase A para preparar E3. Solo copia la tarea desde 00_proyecto/tareas_principales.md a 02_material/E3_tareas/tarea_01_*.md. El recorrido cognitivo lo hace la IA en el hilo de analisis, no WAIO.",
+  "transaccion_id": "tx_waioumbral_preparar_E3_YYYYMMDD_HHMMSS",
+  "acciones": [
+    {"comando": "estado"},
+    {"comando": "leer_archivo", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/tareas_principales.md", "limite": 0},
+    {"comando": "copiar_archivo", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/00_proyecto/tareas_principales.md", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E3_tareas/tarea_01_crear_proyecto.md"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/02_material/E3_tareas", "profundidad": 1}
+  ]
+}

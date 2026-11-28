@@ -1,0 +1,10 @@
+{
+  "_descripcion": "Ejemplo de JSON para cerrar una sesion: empaqueta informes y sesiones en un ZIP con fecha, y verifica el estado final del banco.",
+  "transaccion_id": "tx_waioumbral_cerrar_sesion_YYYYMMDD_HHMMSS",
+  "acciones": [
+    {"comando": "estado"},
+    {"comando": "crear_zip", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/03_informes", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/04_sesiones/cierre_informes_YYYY-MM-DD.zip"},
+    {"comando": "crear_zip", "origen": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/04_sesiones", "destino": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio/04_sesiones/cierre_sesiones_YYYY-MM-DD.zip"},
+    {"comando": "listia", "ruta": "C:/Users/IK/Desktop/proyectos/umbral/umbral waio", "profundidad": 2, "detalles": true}
+  ]
+}

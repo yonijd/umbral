@@ -1,0 +1,21 @@
+{
+  "nombre": "grep",
+  "version": "1.0",
+  "descripcion": "Busqueda avanzada en archivos con soporte para regex, filtros de extension y exclusion. Alias de buscar_contenido.",
+  "tipo": "script",
+  "script": "grep.py",
+  "ruta_script": "core/grep/grep.py",
+  "alias": ["advanced_grep", "buscar_regex", "buscar_contenido"],
+  "parametros": {
+    "ruta": {"tipo": "string", "requerido": true},
+    "patron": {"tipo": "string", "requerido": true},
+    "regex": {"tipo": "boolean", "requerido": false},
+    "case_sensitive": {"tipo": "boolean", "requerido": false},
+    "extension": {"tipo": "string", "requerido": false},
+    "excluir": {"tipo": "string", "requerido": false},
+    "mostrar_lineas": {"tipo": "boolean", "requerido": false},
+    "contexto": {"tipo": "number", "requerido": false}
+  },
+  "perfil_minimo": "standard",
+  "timeout_segundos": 180
+}

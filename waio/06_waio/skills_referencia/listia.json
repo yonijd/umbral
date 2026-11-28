@@ -1,0 +1,17 @@
+{
+  "nombre": "listia",
+  "version": "1.1.0",
+  "descripcion": "Lista el contenido de un directorio en formato JSON estructurado. Optimizado para consumo por IA.",
+  "tipo": "script",
+  "script": "listia.py",
+  "ruta_script": "core/listia/listia.py",
+  "alias": ["explorar", "explore", "tree_json", "scan"],
+  "parametros": {
+    "ruta": {"tipo": "string", "requerido": false, "defecto": "."},
+    "profundidad": {"tipo": "number", "requerido": false, "defecto": 1},
+    "incluir_ocultos": {"tipo": "boolean", "requerido": false},
+    "detalles": {"tipo": "boolean", "requerido": false}
+  },
+  "perfil_minimo": "standard",
+  "timeout_segundos": 120
+}
