@@ -15,6 +15,8 @@ Probado:
 - Modalidad manual: pegar prompts en un hilo de IA.
 - Modalidad WAIO: preparar material con WAIO y analizar en un hilo de IA.
 
+Los informes E1-E3 son hipotesis con evidencia, no observaciones de usuario real. Umbral es una primera pasada: intenta emular al usuario que no esta. Cuando hay una persona disponible, se complementa con una validacion minima.
+
 Pendiente:
 - Ejecutar E1 completo con un hilo de IA y revisar el informe.
 - Adaptar E2 y E3 a productos de consola.
@@ -69,10 +71,13 @@ umbral/
 ├── LICENSE
 ├── CHANGELOG.md
 ├── docs/          documentacion del metodo
-├── manual/        modalidad manual (sin dependencias)
-├── waio/          modalidad ejecutable con WAIO
-└── ejemplos/      auditorias de ejemplo
+├── manual/        plantilla para la modalidad manual
+├── waio/          plantilla para la modalidad WAIO
+├── resultados/    resultados de las pruebas
+└── ejemplos/      auditorias revisadas
 ```
+
+`manual/` y `waio/` son plantillas: se clonan por proyecto. Los resultados van a `resultados/`, y los revisados, a `ejemplos/`.
 
 ## Origen
 
