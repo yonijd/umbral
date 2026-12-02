@@ -1,0 +1,26 @@
+======================================================================
+
+[*] Modo buffer activado. Los resultados se acumulan en memoria.
+[*] Al final, puedes guardar TODO en JSON, YAML o TXT.
+
+[BUFFER] Vacío. Aún no hay keys validadas.
+
+======================================================================
+                     MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]: 1
+
+======================================================================
+              ARCHIVOS ENCONTRADOS
+======================================================================
+  1. config.json
+  2. Cancelar
+
+Seleccione archivo [1-2]: 1
+

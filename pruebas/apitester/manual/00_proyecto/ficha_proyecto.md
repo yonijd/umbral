@@ -1,10 +1,5 @@
 # Ficha de proyecto — APITester
 
-## Proyecto auditado
-- Repo: https://github.com/yonijd/apitester
-- Archivo auditado: `apitester.py`
-- Versión auditada: __version__ = "4.0.0"
-
 ## Qué es
 Herramienta de consola en Python para validar masivamente API keys de servicios de IA (Gemini, OpenAI, Anthropic, Groq, OpenRouter, NVIDIA, Together, SiliconFlow, Cohere, Mistral, DeepSeek, Qwen). Detecta el proveedor por patrón de key, prueba todos los modelos remotos y exporta los válidos a JSON/YAML/TXT.
 

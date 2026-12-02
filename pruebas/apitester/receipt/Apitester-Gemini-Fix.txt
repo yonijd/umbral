@@ -1,0 +1,12 @@
+[1/1] Probando: gemini-2.5-flash... [DEBUG] Status crudo: 404
+[DEBUG] Error crudo: HTTP Error 404: Not Found
+[DEBUG] Respuesta cruda: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements.",
+    "status": "NOT_FOUND"
+  }
+}
+
+[FAIL]
+[FAIL] No se encontraron modelos validos para Google Gemini.

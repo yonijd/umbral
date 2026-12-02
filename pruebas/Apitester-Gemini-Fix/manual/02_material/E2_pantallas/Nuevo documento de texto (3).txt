@@ -1,0 +1,53 @@
+  MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]: 2
+
+======================================================================
+              MODO API KEY INDIVIDUAL
+======================================================================
+
+Ingrese API Key (o 'v' para volver): AQ.Ab8RN6LYeZBZ3m8u7pdzsJYTh_YdcD32DkfZtyHAB59XrQcc0A
+
+[!] No se pudo detectar proveedor automáticamente.
+
+Proveedores disponibles:
+  1. Google Gemini (GRATUITO)
+  2. OpenRouter (GRATUITO)
+  3. Groq (GRATUITO)
+  4. OpenAI (PAGO)
+  5. Anthropic Claude (PAGO)
+  6. NVIDIA NIM (GRATUITO)
+  7. Together AI (GRATUITO)
+  8. DeepSeek (PAGO)
+  9. Qwen (PAGO)
+  10. SiliconFlow (GRATUITO)
+  11. Cohere (GRATUITO)
+  12. Mistral AI (GRATUITO)
+
+Seleccione proveedor [1-12]: 1
+
+[>] Conectando con Google Gemini...
+[>] Descargando catálogo remoto de modelos...
+[>] Se encontraron 1 modelos. Probando cada uno...
+
+  [1/1] Probando: gemini-2.5-flash... [DEBUG] Status crudo: 404
+[DEBUG] Error crudo: HTTP Error 404: Not Found
+[DEBUG] Respuesta cruda: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+[FAIL]
+
+[FAIL] No se encontraron modelos válidos para Google Gemini.
+
+Presione Enter para continuar...

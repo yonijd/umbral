@@ -1,0 +1,30 @@
+[FAIL] No se encontraron modelos válidos para OpenAI.
+
+[!] Proveedor 'custom-provider-0c9762e9-d37f-44c8-9036-a55abb840b88' no soportado, omitiendo.
+
+[*] Probando key para SiliconFlow...
+
+[>] Conectando con SiliconFlow...
+[>] Descargando catálogo remoto de modelos...
+[>] Se encontraron 1 modelos. Probando cada uno...
+
+  [1/1] Probando: Qwen/Qwen2.5-7B-Instruct... [DEBUG] Status crudo: 401
+[DEBUG] Error crudo: HTTP Error 401: Unauthorized
+[DEBUG] Respuesta cruda: {"code":30014,"data":null,"message":"Token is invalid."}
+[FAIL]
+
+[FAIL] No se encontraron modelos válidos para SiliconFlow.
+
+[BUFFER] 1 proveedor(es), 8 modelo(s) válido(s).
+  - OpenRouter: 8 modelos
+
+======================================================================
+                     MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]:

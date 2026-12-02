@@ -1,0 +1,12 @@
+[1/1] Probando: gemini-2.5-flash... [DEBUG] Status crudo: 403
+[DEBUG] Error crudo: HTTP Error 403: Forbidden
+[DEBUG] Respuesta cruda: {
+  "error": {
+    "code": 403,
+    "message": "Permission denied on the service.",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+[FAIL]
+[FAIL] No se encontraron modelos validos para Google Gemini.

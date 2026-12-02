@@ -1,0 +1,34 @@
+els/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+[FAIL]
+
+[FAIL] No se encontraron modelos válidos para Google Gemini.
+
+Presione Enter para continuar...
+
+[BUFFER] 1 proveedor(es), 8 modelo(s) válido(s).
+  - OpenRouter: 8 modelos
+
+======================================================================
+                     MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]: 3
+
+--------------------------------------------------
+  Opciones de guardado:
+  1. Guardar en JSON
+  2. Guardar en YAML
+  3. Guardar en TXT
+  4. Guardar en TODOS (JSON + YAML + TXT)
+  5. Volver
+
+Seleccione [1-5]: 3

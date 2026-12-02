@@ -1,0 +1,34 @@
+
+Seleccione [1-5]: 3
+
+[OK] TXT guardado: C:\Proyectos\mesas de trabajo\umbral\umbral-prueba\Apitester-Gemini-Fix\manual\02_material\E1_codigo_logs\apitester_Github\out\compiled_valid_keys.txt
+
+[BUFFER] 1 proveedor(es), 8 modelo(s) válido(s).
+  - OpenRouter: 8 modelos
+
+======================================================================
+                     MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]: 4
+
+¿Limpiar todo el buffer? (s/n): s
+[OK] Buffer limpiado.
+
+[BUFFER] Vacío. Aún no hay keys validadas.
+
+======================================================================
+                     MENÚ PRINCIPAL
+======================================================================
+  1. Escanear archivo JSON/YAML
+  2. Probar API key individual
+  3. Guardar buffer (JSON / YAML / TXT)
+  4. Limpiar buffer
+  5. Salir
+
+Seleccione [1-5]:

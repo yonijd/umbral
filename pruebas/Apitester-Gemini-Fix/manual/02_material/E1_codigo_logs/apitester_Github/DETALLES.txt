@@ -1,0 +1,128 @@
+================================================================================
+  APITESTER - Validador de API Keys para IA
+================================================================================
+
+DESCRIPCION:
+  Herramienta para validar API keys de servicios de IA (Gemini, OpenAI, 
+  Anthropic, Groq, OpenRouter, NVIDIA NIM, Together AI, SiliconFlow, 
+  Cohere, Mistral, DeepSeek, Qwen).
+
+  Opera con buffer en memoria, acumula resultados de mUltiples fuentes
+  y exporta solo los modelos que responden OK a JSON, YAML o TXT.
+
+================================================================================
+  ADVERTENCIAS DE SEGURIDAD (LEER ANTES DE USAR)
+================================================================================
+
+  !!! ESTE PROGRAMA NO TRUCA LAS API KEYS !!!
+  
+  Las API keys se guardan COMPLETAS y en TEXTO PLANO en los archivos
+  de salida dentro de la carpeta 'out/'.
+  
+  NO COMPARTIR:
+  - compiled_valid_keys.json
+  - compiled_valid_keys.yaml  
+  - compiled_valid_keys.txt
+  
+  Estos archivos contienen tus claves REALES. Cualquier persona con acceso
+  a ellos puede usar tus servicios de IA a tu costo.
+  
+  Si compartiste un archivo por error, ROTA (regenera) TODAS las claves
+  que aparecen en el inmediatamente.
+
+================================================================================
+  INSTALACION
+================================================================================
+
+  Doble clic en: instalar_apitester.bat
+  
+  Esto:
+  - Crea C:\Users\TU_USUARIO\.apitester\
+  - Copia los archivos necesarios
+  - Registra "5 Test API Keys" en el menu contextual
+  
+  El icono aparece al hacer clic derecho en el fondo vacIo de cualquier carpeta
+  (menu "API Tester" → "5 Test API Keys").
+
+================================================================================
+  DESINSTALACION
+================================================================================
+
+  Doble clic en: desinstalar_apitester.bat
+  
+  Esto:
+  - Elimina la entrada del registro
+  - Elimina la carpeta C:\Users\TU_USUARIO\.apitester\ completa
+
+================================================================================
+  USO BASICO
+================================================================================
+
+  1. Escanear archivo JSON/YAML:
+     - Pone tu config.json o config.yaml en la carpeta
+     - Ejecuta el programa
+     - Opcion 1 → selecciona el archivo
+  
+  2. Probar API key individual:
+     - Opcion 2 → pega la key
+     - El programa detecta el proveedor automaticamente
+  
+  3. Guardar resultados:
+     - Opcion 3 → elige formato (JSON/YAML/TXT/TODOS)
+     - Los archivos se guardan en 'out/'
+
+================================================================================
+  PROVEEDORES SOPORTADOS
+================================================================================
+
+  Deteccion automatica por patron:
+  - Gemini     : ^AIza o 39 caracteres
+  - OpenRouter : ^sk-or-v1-
+  - Groq       : ^gsk_
+  - NVIDIA     : ^nvapi-
+  - Together   : 40 caracteres hexadecimales
+  - SiliconFlow: ^sk-tp
+  - Cohere     : 40 caracteres alfanumericos
+  - OpenAI     : ^sk-proj-
+  - Anthropic  : ^sk-ant-api
+  
+  Deteccion manual (seleccionar de lista):
+  - DeepSeek, Qwen, Mistral
+
+================================================================================
+  DEPENDENCIAS
+================================================================================
+
+  NINGUNA. Solo Python 3.7+ (biblioteca estandar).
+  No requiere pip install.
+
+================================================================================
+  ESTRUCTURA DE ARCHIVOS
+================================================================================
+
+  %USERPROFILE%\.apitester\
+  ├── apitester.py               # Script principal
+  ├── desinstalar_apitester.py   # Desinstalador
+  └── desinstalar_apitester.bat  # Lanzador
+  
+  <carpeta_donde_ejecutas>\out\
+  ├── compiled_valid_keys.json   # SALIDA (NO COMPARTIR)
+  ├── compiled_valid_keys.yaml   # SALIDA (NO COMPARTIR)
+  └── compiled_valid_keys.txt    # SALIDA (NO COMPARTIR)
+
+================================================================================
+  OBSERVACIONES
+================================================================================
+
+  - Timeout por peticion: 12 segundos
+  - Forzado IPv4 para evitar timeouts en Windows
+  - Buffer en memoria: los resultados se acumulan hasta que guardes o salgas
+  - Una misma key puede probar todos los modelos del proveedor
+
+================================================================================
+  CONTACTO / REPORTE DE ERRORES
+================================================================================
+
+  GitHub: [URL DEL REPOSITORIO]
+
+================================================================================
