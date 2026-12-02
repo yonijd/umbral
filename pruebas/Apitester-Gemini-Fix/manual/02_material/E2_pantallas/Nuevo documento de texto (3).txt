@@ -12,7 +12,7 @@ Seleccione [1-5]: 2
               MODO API KEY INDIVIDUAL
 ======================================================================
 
-Ingrese API Key (o 'v' para volver): AQ.Ab8RN6LYeZBZ3m8u7pdzsJYTh_YdcD32DkfZtyHAB59XrQcc0A
+Ingrese API Key (o 'v' para volver): AQ.Ab8
 
 [!] No se pudo detectar proveedor automáticamente.
 
