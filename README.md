@@ -24,6 +24,14 @@ Pendiente:
 - Skill `captura_pantalla` (Fase B).
 - Skill `interaccion_guiada` (Fase C).
 
+## Banco de pruebas
+
+Este repo es un banco de pruebas, no una version final.
+
+Va a sufrir modificaciones constantes: prompts, estructura, instrucciones y criterios se adaptan y corrigen segun lo que voy descubriendo en cada prueba, para mejorar el proceso.
+
+Si algo cambio respecto a una prueba anterior, es a proposito. Lo que esta en `pruebas/` muestra como era el metodo en ese momento, no necesariamente como es ahora.
+
 ## Para que esta pensado
 
 Umbral esta pensado para usarse con **IA web** (DeepSeek, ChatGPT, Gemini, Claude). No requiere API keys ni tokens. Tu abres el hilo de IA en el navegador, pegas el prompt y el material, y la IA devuelve el informe. Umbral no se conecta a la IA por API; el puente eres tu.
@@ -64,33 +72,3 @@ Umbral no esta pensado para auditar varios proyectos en la misma carpeta. Cada p
 7. Repite para E2, E3 y E4.
 
 ## Estructura del repo
-
-```
-umbral/
-├── README.md
-├── LICENSE
-├── CHANGELOG.md
-├── docs/          documentacion del metodo
-├── manual/        plantilla para la modalidad manual
-├── waio/          plantilla para la modalidad WAIO
-├── resultados/    resultados de las pruebas
-└── ejemplos/      auditorias revisadas
-```
-
-`manual/` y `waio/` son plantillas: se clonan por proyecto. Los resultados van a `resultados/`, y los revisados, a `ejemplos/`.
-
-## Origen
-
-Umbral nacio de un proceso exploratorio que empezo con un articulo de **Oleksandr** en dev.to:
-
-> [*Your users might not need another feature. They might need you to fix one small thing.*](https://dev.to/alexcodebytes/your-users-might-not-need-another-feature-they-might-need-you-to-fix-one-small-thing-2g7k)
-
-El articulo se uso como punto de partida para unos ensayos con IA web: la idea era convertirlo en un prompt para experimentar. El proceso derivo en la extraccion de ideas y pasos, y esos pasos se convirtieron en un metodo de auditoria de intuicion con 4 estaciones, 8 prompts y dos modalidades de ejecucion (manual y WAIO).
-
-## Motor de orquestacion
-
-La modalidad WAIO usa [WAIO](https://yonijd.github.io/WAIO/) como motor. Umbral no depende de WAIO: la modalidad manual funciona sin el.
-
-## Licencia
-
-MIT

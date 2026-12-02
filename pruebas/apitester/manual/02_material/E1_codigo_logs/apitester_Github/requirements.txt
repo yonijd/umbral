@@ -1,0 +1,8 @@
+# APITester - No requiere dependencias externas
+# Solo Python 3.7+ con biblioteca estándar
+#
+# Para ejecutar:
+#   python apitester.py
+#
+# Para instalar en el sistema (Windows):
+#   instalar_apitester.bat
