@@ -1,6 +1,6 @@
 [FAIL] No se encontraron modelos válidos para OpenAI.
 
-[!] Proveedor 'custom-provider-0c9762e9-d37f-44c8-9036-a55abb840b88' no soportado, omitiendo.
+[!] Proveedor 'custom-provider-0c976' no soportado, omitiendo.
 
 [*] Probando key para SiliconFlow...
 
