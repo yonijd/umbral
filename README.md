@@ -18,7 +18,7 @@ Probado:
 - Primera prueba con apitester (proyecto de consola): E1 y E2 hechos de forma manual, sin WAIO. Informes y mapa en `pruebas/apitester/`.
 
 Los informes E1-E3 son hipotesis con evidencia, no observaciones de usuario real. Umbral es una primera pasada: intenta emular al usuario que no esta. Cuando hay una persona disponible, se complementa con una validacion minima.
-
+- Validación externa: hasta el 6 de diciembre de 2026, ningún usuario desconocido ha ejecutado este método. *(Completar con quién lo ejecutó y en qué fecha cuando se realice una prueba externa).*
 Pendiente:
 
 - E3 y E4 de apitester.
