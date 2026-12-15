@@ -8,17 +8,17 @@ No busca bugs, problemas de seguridad ni rendimiento. Busca la brecha entre lo q
 
 ## Estado del proyecto
 
-**v0.1.0 - proyecto de pruebas.** El metodo, los prompts y la estructura se han validado con un solo proyecto (una herramienta de consola) y se actualizaran a medida que se realicen mas pruebas. No se considera estable ni completo.
+**v0.1.0 - proyecto de pruebas.** El metodo, los prompts y la estructura se han validado en pruebas sobre herramientas de consola y se actualizaran a medida que se realicen mas pruebas. No se considera estable ni completo. La version empaquetable actual esta en `plantilla/umbral-v0.1.0/` y disponible como `umbral-v0.1.0.zip` en **Releases**.
 
 Probado:
 
-- Estructura de carpetas y 8 prompts (P1-P8).
-- Modalidad manual: pegar prompts en un hilo de IA.
-- Modalidad WAIO: preparar material con WAIO y analizar en un hilo de IA.
-- Primera prueba con apitester (proyecto de consola): E1 y E2 hechos de forma manual, sin WAIO. Informes y mapa en `pruebas/apitester/`.
+- Estructura de carpetas y 8 prompts (P1-P8) en `plantilla/umbral-v0.1.0/`.
+- Modalidad manual (`metodo-manual/`): pegar prompts en un hilo de IA.
+- Modalidad WAIO (`metodo-waio/`): preparar material con WAIO y analizar en un hilo de IA.
+- Pruebas registradas en `pruebas/apitester/` y `pruebas/Apitester-Gemini-Fix/`.
 
 Los informes E1-E3 son hipotesis con evidencia, no observaciones de usuario real. Umbral es una primera pasada: intenta emular al usuario que no esta. Cuando hay una persona disponible, se complementa con una validacion minima.
-- Hasta el 10 de diciembre de 2026, ningún usuario desconocido ha ejecutado esto. *(Completar: quién y fecha).*
+- Hasta el 14 de diciembre de 2026, ningún usuario desconocido ha ejecutado esto. *(Completar: quién y fecha).*
 
 Pendiente:
 
@@ -53,33 +53,33 @@ Umbral esta pensado para usarse con **IA web** (DeepSeek, ChatGPT, Gemini, Claud
 
 ### Regla de higiene: un Umbral limpio por proyecto
 
-Umbral no esta pensado para auditar varios proyectos en la misma carpeta. Cada proyecto auditado debe tener su propia copia limpia de Umbral. Clona este repo en una carpeta nueva (`umbral-proyectoX/`) por cada proyecto que quieras auditar.
+Umbral no esta pensado para auditar varios proyectos en la misma carpeta. Cada proyecto auditado debe tener su propia copia limpia de Umbral. Descarga `umbral-v0.1.0.zip` desde **Releases** o copia `plantilla/umbral-v0.1.0/` en una carpeta nueva (`umbral-proyectoX/`) por cada proyecto que quieras auditar.
 
 ### Opcion A - Manual
 
-1. Clona este repo en una carpeta nueva: `umbral-proyectoX/`.
+1. Copia `plantilla/umbral-v0.1.0/` (o extrae `umbral-v0.1.0.zip`) en una carpeta nueva para el proyecto: `umbral-proyectoX/`.
 
-2. Rellena `manual/00_proyecto/ficha_proyecto.md` con los datos del proyecto X.
+2. Rellena `plantilla/umbral-v0.1.0/metodo-manual/00_proyecto/ficha_proyecto.md` (o `metodo-manual/00_proyecto/ficha_proyecto.md` dentro de tu copia) con los datos del proyecto X.
 
-3. Ejecuta E1: abre un hilo de IA, pega `manual/01_prompts/P1_analisis_codigo.md` y el material de `manual/02_material/E1_codigo_logs/`.
+3. Ejecuta E1: abre un hilo de IA, pega `metodo-manual/01_prompts/P1_analisis_codigo.md` y el material de `metodo-manual/02_material/E1_codigo_logs/`.
 
-4. Guarda el informe en `manual/03_informes/E1_informe.md`.
+4. Guarda el informe en `metodo-manual/03_informes/E1_informe.md`.
 
 5. Repite para E2, E3 y E4.
 
 ### Opcion B - WAIO
 
-1. Clona este repo en una carpeta nueva: `umbral-proyectoX/`.
+1. Copia `plantilla/umbral-v0.1.0/` (o extrae `umbral-v0.1.0.zip`) en una carpeta nueva para el proyecto: `umbral-proyectoX/`.
 
-2. Abre WAIO en la **raiz** de `umbral-proyectoX/` (clic derecho en la carpeta, "Start WAIO Here"). Eso hace que todo el repo sea el sandbox de WAIO.
+2. Abre WAIO en la carpeta de trabajo del proyecto o en `plantilla/umbral-v0.1.0/metodo-waio/` (clic derecho en la carpeta, "Start WAIO Here"). Eso hace que esa carpeta sea el sandbox de WAIO.
 
-3. Rellena `waio/00_proyecto/ficha_proyecto.md`.
+3. Rellena `metodo-waio/00_proyecto/ficha_proyecto.md`.
 
-4. Ejecuta el JSON de Fase A (`waio/06_waio/ejemplos/fase_A_preparar_E1.json`) para preparar el material.
+4. Ejecuta el JSON de Fase A (`metodo-waio/06_waio/ejemplos/fase_A_preparar_E1.json`) para preparar el material.
 
-5. Abre un hilo de IA, pega `waio/01_prompts/P1_analisis_codigo.md` y el material de `waio/02_material/E1_codigo_logs/`.
+5. Abre un hilo de IA, pega `metodo-waio/01_prompts/P1_analisis_codigo.md` y el material de `metodo-waio/02_material/E1_codigo_logs/`.
 
-6. Guarda el informe en `waio/03_informes/E1_informe.md`.
+6. Guarda el informe en `metodo-waio/03_informes/E1_informe.md`.
 
 7. Repite para E2, E3 y E4.
 
@@ -87,8 +87,7 @@ Umbral no esta pensado para auditar varios proyectos en la misma carpeta. Cada p
 
 ## Estructura del repo
 
-- `manual/` - modalidad manual
-- `waio/` - modalidad WAIO
+- `plantilla/` - version empaquetable (`umbral-v0.1.0/` con `metodo-manual/` y `metodo-waio/`, y `umbral-v0.1.0.zip`)
 - `docs/` - documentacion
 - `ejemplos/` - auditorias completas curadas
 - `pruebas/` - pruebas publicadas tal cual salieron
